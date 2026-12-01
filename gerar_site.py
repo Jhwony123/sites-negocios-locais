@@ -80,7 +80,9 @@ def cat_de(texto):
 
 
 def slug(s):
-    s = re.sub(r"[^\w\s-]", "", (s or "").lower())
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()  # tira acentos
+    s = re.sub(r"[^\w\s-]", "", s.lower())
     return re.sub(r"[\s_-]+", "-", s).strip("-")[:50] or "negocio"
 
 

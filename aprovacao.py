@@ -7,11 +7,13 @@ import csv, re, sys, urllib.parse
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-PREVIA_BASE = "{{PUBLICAR}}"   # trocar pela URL real após publicar (Netlify/GitHub Pages)
+PREVIA_BASE = "https://jhwony123.github.io/sites-negocios-locais/sites"   # GitHub Pages (publicado)
 
 
 def slug(s):
-    s = re.sub(r"[^\w\s-]", "", (s or "").lower())
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode()  # tira acentos
+    s = re.sub(r"[^\w\s-]", "", s.lower())
     return re.sub(r"[\s_-]+", "-", s).strip("-")[:50] or "negocio"
 
 
