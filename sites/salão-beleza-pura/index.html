@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Salão Beleza Pura — Amparo</title>
+<meta name="description" content="Salão Beleza Pura em Amparo. Beleza e autoestima, do seu jeito, em Amparo.">
+<style>
+  :root{
+    --bg:#ffffff; --ink:#1c1a17; --mute:#6b6459; --linha:#ece6dc;
+    --cor:#8a4b86; --cor2:#f6eef6; --zap:#25d366;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  img{max-width:100%;display:block}
+  .w{max-width:1040px;margin:0 auto;padding:0 20px}
+  a{color:inherit}
+  /* topo */
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+  header .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font:700 20px Georgia,serif;color:var(--cor)}
+  nav a{margin-left:22px;text-decoration:none;color:var(--mute);font-size:15px}
+  nav a:hover{color:var(--cor)}
+  @media(max-width:640px){nav{display:none}}
+  /* hero */
+  .hero{position:relative;min-height:74vh;display:flex;align-items:center;color:#fff;text-align:center;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55)),var(--cor);background-size:cover;background-position:center}
+  .hero .w{width:100%}
+  .hero .cat{letter-spacing:3px;text-transform:uppercase;font-size:13px;opacity:.9}
+  .hero h1{font:700 clamp(34px,7vw,60px)/1.05 Georgia,serif;margin:12px 0}
+  .hero p{font-size:clamp(17px,2.4vw,21px);max-width:620px;margin:0 auto 26px;opacity:.95}
+  .btn{display:inline-block;background:var(--zap);color:#fff;text-decoration:none;padding:15px 26px;border-radius:40px;font-weight:600;font-size:17px}
+  .btn.linha{background:transparent;border:2px solid #fff;margin-left:10px}
+  @media(max-width:560px){.hero{min-height:62vh}.btn{display:block;max-width:300px;margin:0 auto 10px}.btn.linha{margin-left:auto}}
+  /* secoes */
+  section{padding:64px 0}
+  h2{font:700 30px Georgia,serif;color:var(--cor);margin:0 0 8px}
+  .sub{color:var(--mute);margin:0 0 28px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{border:1px solid var(--linha);border-radius:16px;padding:24px;background:#fff}
+  .card h3{margin:0 0 6px;font-size:19px}
+  .card p{margin:0;color:var(--mute);font-size:15px}
+  .foto{background:#efe9df url('') center/cover;border-radius:16px;min-height:300px;position:relative}
+  .foto::after{content:"[trocar por foto real do negócio]";position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;padding:3px 8px;border-radius:6px}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+  @media(max-width:760px){.duas{grid-template-columns:1fr}}
+  .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+  .info div b{display:block;color:var(--cor)}
+  .nota{display:flex;align-items:center;gap:14px;background:var(--cor2);border-radius:16px;padding:22px 26px;flex-wrap:wrap}
+  .nota .n{font:700 44px Georgia,serif;color:var(--cor)}
+  .estrelas{color:#f3a712;font-size:22px;letter-spacing:2px}
+  .fim{background:var(--cor);color:#fff;text-align:center}
+  .fim h2{color:#fff}
+  .fim .btn{margin-top:10px}
+  footer{padding:28px 0;text-align:center;color:var(--mute);font-size:13px}
+  /* botão flutuante do whatsapp */
+  .flut{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;background:var(--zap);
+    color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 24px rgba(0,0,0,.25);text-decoration:none;font-size:30px}
+  .marca{background:#fff7e6;border:1px dashed #e0b84d;color:#8a6d1f;text-align:center;font-size:13px;padding:8px}
+</style>
+</head>
+<body>
+<div class="marca">Prévia feita para Salão Beleza Pura · ainda não publicado · troque textos e fotos à vontade</div>
+
+<header><div class="w">
+  <div class="logo">Salão Beleza Pura</div>
+  <nav>
+    <a href="#sobre">Sobre</a><a href="#destaques">Serviços</a>
+    <a href="#visita">Visita</a><a href="#contato">Contato</a>
+  </nav>
+</div></header>
+
+<div class="hero" style="--cor:#8a4b86">
+  <div class="w">
+    <div class="cat">Salão de Beleza · Amparo</div>
+    <h1>Salão Beleza Pura</h1>
+    <p>Beleza e autoestima, do seu jeito, em Amparo.</p>
+    <a class="btn" href="https://wa.me/5519966663333?text=Ol%C3%A1%21%20Vim%20pelo%20site%20de%20Sal%C3%A3o%20Beleza%20Pura.%20">Falar no WhatsApp</a>
+    <a class="btn linha" href="#visita">Como chegar</a>
+  </div>
+</div>
+
+<section id="sobre"><div class="w duas">
+  <div>
+    <h2>Bem-vindo</h2>
+    <p class="sub">Amparo — Serra Negra e região</p>
+    <p>Cortes, cuidados e aquele momento só seu. Profissionais atenciosos para você sair daqui ainda mais bonito(a).</p>
+    <p>Atendimento próximo e de confiança. Chame no WhatsApp e fale direto com a gente.</p>
+  </div>
+  <div class="foto"></div>
+</div></section>
+
+<section id="destaques" style="background:var(--cor2)"><div class="w">
+  <h2>Serviços</h2>
+  <p class="sub">O que oferecemos</p>
+  <div class="cards"><div class="card"><h3>Cabelo</h3><p>Corte, coloração e tratamentos.</p></div><div class="card"><h3>Cuidados</h3><p>Mãos, pés e muito mais.</p></div><div class="card"><h3>Agende pelo WhatsApp</h3><p>Marque seu horário sem fila.</p></div></div>
+</div></section>
+
+<section id="visita"><div class="w">
+  <h2>Venha nos visitar</h2>
+  <p class="sub">Endereço, horário e contato</p>
+  <div class="info">
+    <div><b>Endereço</b>Rua do Comércio, 12 - Amparo, SP</div>
+    <div><b>Horário</b>Ter a Sab 9h-19h</div>
+    <div><b>Telefone</b>(19) 96666-3333</div>
+  </div>
+  <div style="margin-top:24px"><iframe src="https://www.google.com/maps?q=Rua%20do%20Com%C3%A9rcio%2C%2012%20-%20Amparo%2C%20SP&output=embed" width="100%" height="320" style="border:0;border-radius:16px" loading="lazy"></iframe></div>
+</div></section>
+
+<section><div class="w"><div class="nota"><div class="n">4.8</div><div><div class="estrelas">★★★★★</div><div style="color:var(--mute)">97 avaliações no Google</div></div><div style="margin-left:auto"><a href="https://maps.google.com" target="_blank" style="color:var(--cor);font-weight:600">Ver no Google →</a></div></div></div></section>
+
+<section class="fim" id="contato"><div class="w">
+  <h2>Faça seu pedido ou reserva</h2>
+  <p>Estamos a uma mensagem de distância.</p>
+  <a class="btn" href="https://wa.me/5519966663333?text=Ol%C3%A1%21%20Vim%20pelo%20site%20de%20Sal%C3%A3o%20Beleza%20Pura.%20">Chamar no WhatsApp</a>
+</div></section>
+
+<footer><div class="w">Salão Beleza Pura · Amparo · site por Jhow Sites</div></footer>
+<a class="flut" href="https://wa.me/5519966663333?text=Ol%C3%A1%21%20Vim%20pelo%20site%20de%20Sal%C3%A3o%20Beleza%20Pura.%20" aria-label="WhatsApp">💬</a>
+</body>
+</html>
