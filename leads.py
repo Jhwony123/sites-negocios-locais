@@ -9,8 +9,8 @@ import csv, json, os, ssl, sys, time, urllib.request
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-CIDADES = ["Serra Negra SP", "Amparo SP", "Lindóia SP", "Águas de Lindóia SP",
-           "Monte Alegre do Sul SP", "Socorro SP", "Itapira SP"]
+CIDADES = ["Guarulhos SP", "Osasco SP", "Santo André SP", "São Bernardo do Campo SP",
+           "Diadema SP", "Mauá SP", "Carapicuíba SP"]
 CATEGORIAS = ["restaurante", "pousada", "salão de beleza", "oficina mecânica",
               "loja de roupas", "pet shop", "clínica", "lanchonete"]
 ENDPOINT = "https://places.googleapis.com/v1/places:searchText"
